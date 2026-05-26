@@ -6,3 +6,4 @@ dotenv
 beautifulsoup4
 streamlit
 langchain-text-splitter
+sentence-transformers
