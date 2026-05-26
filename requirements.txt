@@ -1,0 +1,8 @@
+langchain
+langchain-community
+langchain-Huggingface
+langchain-Groq
+dotenv
+beautifulsoup4
+streamlit
+langchain-text-splitter
